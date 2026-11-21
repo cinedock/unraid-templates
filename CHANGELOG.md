@@ -4,6 +4,16 @@ This file records user-visible changes in each published Kinostrata container re
 the Unraid Community Applications launch. Earlier builds were internal development versions and are
 not part of the public release history. Git commit history remains the technical audit trail.
 
+## 4.20.0 - 21 November 2026
+
+- **Away from home plays the original when your connection can take it.** Kinostrata measures the line to your media server before a film starts and converts only when the original will not fit. Auto is the new default video quality; a quality you choose stays your limit. Plex Relay is held to 2 Mbps.
+- **Subtitles follow your language:** off for a film in your language (forced lines still show); English, or your server's subtitle language, for a foreign-language film. A separate .srt beside the film is used.
+- **Plex chapter pictures** show in the Scenes menu on the television when Plex has made them.
+- **One Setup layout on the television:** the same side menu and text sizes on every page, colours that follow your Background.
+- **Seasonal:** a larger Christmas list (2,361 films); the Thanksgiving row is called Thanksgiving.
+- **Fixed:** a library under More opens when picked; Search returns to the letters on a television; Setup and Help scroll back to their top; the Plex link QR code shows without scrolling.
+- **TV app 0.2.16 (Fire TV and Shield) is published with it:** install it over the old app. Kinostrata Zidoo is unchanged.
+
 ## 4.19.0 - 9 November 2026
 
 - **An Update tab beside Setup.** On a television, when a newer Kinostrata TV app is published, an Update tab appears at the top, between the menu and your name; with nothing to update it is not shown. Press OK to update. A TV app older than 0.2.10 cannot update itself, so the tab shows the steps on screen. On Windows and Mac it opens the download page.
