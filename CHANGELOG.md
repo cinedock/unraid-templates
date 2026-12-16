@@ -4,6 +4,13 @@ This file records user-visible changes in each published Kinostrata container re
 the Unraid Community Applications launch. Earlier builds were internal development versions and are
 not part of the public release history. Git commit history remains the technical audit trail.
 
+## 4.21.0 - 16 December 2026
+
+- **Home style: Picture on top**, a new choice in Setup > Look on a television: the posters stay as they are, and the highlighted title's picture, details and trailer fill the top of Home and the film and TV tabs. Classic stays the default.
+- **Trailers come only from your media server.** Kinostrata no longer contains a trailer downloader; it plays your server's trailers, and a server's online trailer link opens in YouTube's own player.
+- **Fixed:** the Setup cards no longer touch each other on a Zidoo; the TV app's Connection page shows one Video quality value.
+- **TV app 0.2.17 (Fire TV and Shield) is published with it:** install it over the old app. Kinostrata Zidoo is unchanged.
+
 ## 4.20.0 - 21 November 2026
 
 - **Away from home plays the original when your connection can take it.** Kinostrata measures the line to your media server before a film starts and converts only when the original will not fit. Auto is the new default video quality; a quality you choose stays your limit. Plex Relay is held to 2 Mbps.
