@@ -11,6 +11,9 @@
   <Project>https://kinostrata.com</Project>
   <Overview>Rediscover your library. Kinostrata gives Plex, Emby or Jellyfin an enhanced browsing experience on the NVIDIA Shield TV, on an Amazon Fire TV Stick, on Zidoo media players, or in a browser on your computer or tablet.</Overview>
   <Changes>
+### 4.22.0 (21 December 2026)
+- New: Preset looks in Setup &gt; Layout on a television (Off, Picture on top, Compact, Flicks, Fanart, Scape). Scape makes Home a full-screen wall of your films. Explore films on every actor's page. Home Spotlight Hidden also hides it on the library tabs. TV app 0.2.18 for Fire TV and Shield.
+
 ### 4.21.0 (16 December 2026)
 - New: Home style Picture on top in Setup &gt; Look on a television. Trailers now come only from your media server (no built-in downloader). Fixed: Setup spacing on Zidoo; one Video quality value on the TV app's Connection page. TV app 0.2.17 published with it.
 

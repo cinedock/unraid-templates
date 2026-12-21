@@ -4,6 +4,14 @@ This file records user-visible changes in each published Kinostrata container re
 the Unraid Community Applications launch. Earlier builds were internal development versions and are
 not part of the public release history. Git commit history remains the technical audit trail.
 
+## 4.22.0 - 21 December 2026
+
+- **Preset looks**, on a television in Setup > Layout > Preset looks: Off, Picture on top, Compact, Flicks, Fanart and Scape, each with its own background that you can still change.
+- **Scape**: Home becomes a full-screen wall of your films, with a synopsis beside the cover you rest on and its own menu for Films, TV, Collections, Franchises, Search and Setup.
+- **Explore films** on every actor's page: every film they acted in, yours first and the rest greyed out.
+- **Home Spotlight Hidden** now hides the Spotlight on the library tabs too.
+- **TV app 0.2.18 (Fire TV and Shield) is published with it:** install it over the old app. Kinostrata Zidoo is unchanged.
+
 ## 4.21.0 - 16 December 2026
 
 - **Home style: Picture on top**, a new choice in Setup > Look on a television: the posters stay as they are, and the highlighted title's picture, details and trailer fill the top of Home and the film and TV tabs. Classic stays the default.
