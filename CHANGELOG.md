@@ -4,6 +4,12 @@ This file records user-visible changes in each published Kinostrata container re
 the Unraid Community Applications launch. Earlier builds were internal development versions and are
 not part of the public release history. Git commit history remains the technical audit trail.
 
+## 4.23.0 - 22 December 2026
+
+- **Skip Intro**: while an episode's opening titles play, a button at the bottom right jumps past them, in the browser and in the TV app. Your media server finds the intros, so it shows only on episodes the server has marked: Emby with Emby Premiere, Plex with Plex Pass, Jellyfin 10.10 or later with a plugin that marks intros.
+- **Chapters**: Emby's own intro and credits marks no longer appear among an episode's scenes.
+- **TV app 0.2.19 (Fire TV and Shield) is published with it** and is needed for Skip Intro on the television: install it over the old app. Kinostrata Zidoo is unchanged; the Zidoo's own player has no Skip Intro.
+
 ## 4.22.0 - 21 December 2026
 
 - **Preset looks**, on a television in Setup > Layout > Preset looks: Off, Picture on top, Compact, Flicks, Fanart and Scape, each with its own background that you can still change.

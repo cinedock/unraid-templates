@@ -11,6 +11,9 @@
   <Project>https://kinostrata.com</Project>
   <Overview>Rediscover your library. Kinostrata gives Plex, Emby or Jellyfin an enhanced browsing experience on the NVIDIA Shield TV, on an Amazon Fire TV Stick, on Zidoo media players, or in a browser on your computer or tablet.</Overview>
   <Changes>
+### 4.23.0 (22 December 2026)
+- New: Skip Intro on Emby, Plex and Jellyfin, in the browser and the TV app, on episodes your media server has marked. Emby's own intro and credits marks no longer appear among the scenes. TV app 0.2.19 for Fire TV and Shield is needed for it on the television (install over the old app); Zidoo unchanged.
+
 ### 4.22.0 (21 December 2026)
 - New: Preset looks in Setup &gt; Layout on a television (Off, Picture on top, Compact, Flicks, Fanart, Scape). Scape makes Home a full-screen wall of your films. Explore films on every actor's page. Home Spotlight Hidden also hides it on the library tabs. TV app 0.2.18 for Fire TV and Shield.
 
